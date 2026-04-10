@@ -27,6 +27,8 @@ func SetupRouter(
 		api.POST("/transactions", transactionController.Create)
 		api.GET("/transactions", transactionController.GetAll)
 		api.GET("/transactions/summary", transactionController.GetSummary)
+		api.DELETE("/transactions/:id", transactionController.Delete)
+		api.PUT("/transactions/:id", transactionController.Update)
 	}
 
 	return r
