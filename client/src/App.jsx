@@ -1,12 +1,14 @@
 import React from "react"
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Dashboard from './pages/Dashboard'
 
 function App() {
-
   return (
-    <div>
-      <h1>Expense Tracker Dashboard</h1>
-      <p>Aplikasi pencatat keuangan Vanilla Go + React</p>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
